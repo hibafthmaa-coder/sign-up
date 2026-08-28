@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-Up Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <div class="left">
+        <div class="logo">
+            <img src="images/odin-logo.png" alt="odin logo">
+            <span>ODIN</span>
+        </div>
+        <p>Photo by ... on Unsplash</p>
+    </div>
+
+    <div class="right">
+        <div class="intro">
+            <p>
+                This is not a real online service! You know you need
+                something like this in your life to help you realize
+                your deepest dreams.
+            </p>
+
+            <p>You know you want to.</p>
+            <h3>Let's do this!</h3>
+        </div>
+
+        <form>
+            <div class="form-row">
+                <div>
+                    <label>FIRST NAME</label>
+                    <input type="text">
+                </div>
+
+                <div>
+                    <label>LAST NAME</label>
+                    <input type="text">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div>
+                    <label>EMAIL</label>
+                    <input type="email">
+                </div>
+
+                <div>
+                    <label>PHONE NUMBER</label>
+                    <input type="tel">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div>
+                    <label>PASSWORD</label>
+                    <input type="password" required minlength="8">
+                </div>
+
+                <div>
+                    <label>CONFIRM PASSWORD</label>
+                    <input type="password" required minlength="8">
+                </div>
+            </div>
+
+            <button>Create Account</button>
+
+            <p>Already have an account? <a href="#">Log in</a></p>
+        </form>
+    </div>
+
+</div>
+</body>
+</html>

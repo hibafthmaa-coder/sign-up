@@ -1,0 +1,130 @@
+@import url("https://www.joelcarrouche.com/fonts/norse");
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #222;
+}
+
+.container {
+    display: flex;
+    width: 900px;
+    height: 600px;
+    margin: 50px auto;
+    background-color: white;
+}
+
+/* LEFT SIDE */
+
+.left {
+    width: 35%;
+    background-image: url("images/leaf.jpg");
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px;
+}
+
+.logo {
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    margin-top: 100px;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: norse;
+}
+.logo img{
+    width: 50px;
+    height: 50px;
+}
+.left p {
+    font-size: 10px;
+}
+
+/* RIGHT SIDE */
+
+.right {
+    width: 65%;
+    padding: 80px 40px;
+}
+
+.intro {
+    margin-bottom: 30px;
+}
+
+.intro p {
+    margin-bottom: 20px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.intro h3 {
+    margin-top: 25px;
+}
+
+/* FORM */
+
+.form-row {
+    display: flex;
+    gap: 35px;
+    margin-bottom: 20px;
+}
+
+.form-row > div {
+    flex: 1;
+}
+
+label {
+    display: block;
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+input {
+    width: 100%;
+    height: 30px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    padding: 5px;
+}
+input:user-invalid{
+    border: 1px solid red;
+}
+
+/* BUTTON */
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #596f42;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+form > p {
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+a {
+    color: #596f42;
+    font-weight: bold;
+}
